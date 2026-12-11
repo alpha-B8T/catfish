@@ -21,6 +21,6 @@ const GAMES = [
     "pink elephant paradox",
     "term first introduced in 2026",
     "unsolved mystery"
-    ],, description:'Never heard of Q9'}
+    ], description:'Never heard of Q9'}
   ]}
 ];
